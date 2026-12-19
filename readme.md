@@ -11,7 +11,9 @@ Complete fabrication workflow, mask layout, cleanroom processing photos, electri
 - **Layout:** 2-layer capacitor array mask designed in **CleWin** (`01_Mask_Design_CleWin`, `02_Mask_design_CleWin_Practice`).
 - **Process Steps:** Contact pads and multi-size square patterns prepared for direct-write / mask-aligner lithography.
 
-![CleWin Mask Design](01_Mask_Design_CleWin.jpg)
+| Spin Coating (S18 PR) | E-Beam Evaporation (Ti/Ag) | Lift-Off Pattern |
+| :---: | :---: | :---: |
+| ![Spin Coating](03_Cleanroom_Fabrication_spincoating_positivepr_S18.jpeg) | ![Ti-Ag Deposition](Wafer_Ti-Ag_deposition_EBV.jpeg) | ![Lift-Off](lift-off.jpeg) |
 
 ---
 
