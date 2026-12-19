@@ -11,28 +11,36 @@ Complete fabrication workflow, mask layout, cleanroom processing photos, electri
 - **Layout:** 2-layer capacitor array mask designed in **CleWin** (`01_Mask_Design_CleWin`, `02_Mask_design_CleWin_Practice`).
 - **Process Steps:** Contact pads and multi-size square patterns prepared for direct-write / mask-aligner lithography.
 
+| CleWin Mask Design | CleWin Practice Layout |
+| :---: | :---: |
+| ![CleWin Mask Design](01_Mask_Design_CleWin.jpeg) | ![CleWin Practice](02_Mask_design_CleWin_Practice.jpeg) |
+
+---
+
+## 2. Cleanroom Fabrication (Class 1000 & Class 100 Yellow Room)
+- **Wafer Cleaning:** Standard **Acetone → IPA → 4N DI Water** wet cleaning; **HF** native-oxide removal demonstration & safety protocols.
+- **Photolithography:** Vacuum-chuck spin coating with **S18-series positive photoresist** (overcut vs. undercut discussion for lift-off), alignment, and exposure in Class 100 yellow room.
+- **Metallization & Lift-Off:** **Ti/Ag e-beam evaporation** (Class 1000; Ti used for O₂-affinity adhesion) followed by Class 100 photoresist stripping / lift-off.
+
 | Spin Coating (S18 PR) | E-Beam Evaporation (Ti/Ag) | Lift-Off Pattern |
 | :---: | :---: | :---: |
 | ![Spin Coating](03_Cleanroom_Fabrication_spincoating_positivepr_S18.jpeg) | ![Ti-Ag Deposition](Wafer_Ti-Ag_deposition_EBV.jpeg) | ![Lift-Off](lift-off.jpeg) |
 
 ---
 
-## 2. Cleanroom Fabrication (Class 1000 & Class 100 Yellow Room)
-- **Wafer Cleaning:** Standard **Acetone → IPA → 4N DI Water** wet cleaning; **HF** native-oxide removal demonstration & safety protocols.
-- **Photolithography:** Vacuum-chuck spin coating with **S18-series positive photoresist** (overcut vs. undercut discussion for lift-off), alignment, and exposure in Class 100 yellow room (`03_Cleanroom_Fabrication_spincoating_positivepr_S18`).
-- **Metallization & Lift-Off:** **Ti/Ag e-beam evaporation** (Class 1000; Ti used for $\text{O}_2$-affinity adhesion) followed by Class 100 photoresist stripping / lift-off (`setup_metallization`, `Wafer_Ti-Ag_deposition_EBV`, `lift-off`).
-
-| Spin Coating (S18 PR) | E-Beam Evaporation (Ti/Ag) | Lift-Off Pattern |
-| :---: | :---: | :---: |
-| ![Spin Coating](03_Cleanroom_Fabrication_spincoating_positivepr_S18.jpg) | ![Ti-Ag Deposition](Wafer_Ti-Ag_deposition_EBV.jpg) | ![Lift-Off](lift-off.jpg) |
-
----
-
 ## 3. Electrical Characterization Results (NRF Probe Station)
 Located in `characterization results/`:
-- **GaAs Schottky Diode (Reference):** Measured $C\text{--}V$ and $I\text{--}V$ (round contact) characteristics.
-- **Fabricated Ti/Ag Silicon Sample:** Measured linear $I\text{--}V$ and log-scale $I\text{--}V$ characteristics.
+- **GaAs Schottky Diode (Reference):** Measured C–V and I–V (round contact) characteristics.
+- **Fabricated Ti/Ag Silicon Sample:** Measured linear I–V and log-scale I–V characteristics.
 - **Other Lab Modules:** Raman spectroscopy verification & mapping discussion; circuit lab thermal chamber (−40 °C to +125 °C, FPGA-controlled), KiCad ADC PCB, pseudo-random/Hadamard DSO bandwidth-extension, and SPAD quenching/pulse-stretching concepts.
+
+| GaAs Schottky Diode (C–V) | GaAs Schottky Diode (I–V) |
+| :---: | :---: |
+| ![GaAs C-V](characterization%20results/cv_gaas_schottky_diode.jpeg) | ![GaAs I-V](characterization%20results/iv_gaas_schottky_diode_round_contact.jpeg) |
+
+| Ti/Ag Si Sample (I–V) | Ti/Ag Si Sample (Log I–V) |
+| :---: | :---: |
+| ![Ti-Ag I-V](characterization%20results/iv_ti_ag_si_sample.jpeg) | ![Ti-Ag Log I-V](characterization%20results/iv_log_ti_ag_si_sample.jpeg) |
 
 ---
 
@@ -43,5 +51,5 @@ Located in `qtcad_results/`:
 ---
 
 ## 5. Agenda & Certificate
-- **Program Schedule:** `Hands-On Agenda.pdf`
-- **Certificate:** `participation certificate`
+- **Program Schedule:** [Hands-On Agenda.pdf](Hands-On%20Agenda.pdf)
+- **Certificate:** ![Participation Certificate](participation%20certificate.jpeg)
